@@ -51,7 +51,7 @@ Flask_and_MongoDB_Adya_Tirvir/
 
 1. Clone the repository:
 
-   `git clone YOUR_GITHUB_REPOSITORY_URL`
+   `git clone https://github.com/dradya/Flask_and_MongoDB_Adya_Tirvir`
 
 2. Navigate into the project directory.
 
@@ -95,7 +95,7 @@ The `screenshots` directory contains evidence of the application interface, serv
 
 ## GitHub Repository
 
-YOUR_GITHUB_REPOSITORY_URL
+https://github.com/dradya/Flask_and_MongoDB_Adya_Tirvir
 
 ## Security
 
